@@ -20,6 +20,7 @@ As a **Cypress Ambassador**, I teach courses and give talks about test automatio
 | **Create a test** | Analyse the case, build the scenario, review it independently | Approves the final proposal |
 | **Investigate a regression** | Find the cause, fix only what is the test's fault, check the fix | Prioritises bugs, approves fixes |
 | **Review code** | Compare the change with the case, look for reuse, leave drafts | Edits and sends the comments |
+| **Report a bug** | Ask for what is missing, write the report, file it and check the alert | Describes the failure, confirms the report |
 
 I also test AI products: the MCP servers that connect assistants to real data. [See how each flow works](https://javierfb83.github.io/#ai).
 
