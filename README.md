@@ -1,46 +1,63 @@
+![Javier Flores, QA Lead and Cypress Ambassador](assets/banner.svg)
+
 # Hi, I'm Javier Flores 👋
 
 **QA Lead at [Plytix](https://www.plytix.com) · Cypress Ambassador · Málaga, Spain**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-javier--flores--borrego-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/javier-flores-borrego)
-[![Cypress Ambassador](https://img.shields.io/badge/Cypress-Ambassador-69D3A7?logo=cypress&logoColor=white)](https://www.cypress.io/ambassadors)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white)](mailto:javifbb1983@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-javierfb83.github.io-00463C)](https://javierfb83.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-javier--flores--qa-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/javier-flores-qa/)
+[![Cypress Ambassador](https://img.shields.io/badge/Cypress-Ambassador-69D3A7?logo=cypress&logoColor=white)](https://www.cypress.io/blog/cypress-ambassador-spotlight-javier-flores)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white)](mailto:javifb1983@gmail.com)
 
-I build and maintain end-to-end test automation for a SaaS PIM platform, with a focus on reliable, maintainable suites that run in CI on every release.
+I design testing systems for web products: UI, API and performance. I use AI agents for the repetitive work, and I build the checks that let me trust what they do.
 
 As a **Cypress Ambassador**, I teach courses and give talks about test automation **in Spanish**, helping the Spanish-speaking community get started with Cypress and good testing practices.
 
-## 🧪 What I work on
+## 🤖 Building with AI
 
-- **E2E automation** with Cypress + Cucumber (Gherkin), Page Object Model and reusable step libraries
-- **API testing** and test data setup through APIs
-- **Integration testing** against third-party platforms (e.g. e-commerce channels)
-- **Performance & load testing** with Locust
-- **CI/CD pipelines** for test execution in GitLab CI and GitHub Actions
+| Flow | What the agents do | What a person does |
+|---|---|---|
+| **Create a test** | Analyse the case, build the scenario, review it independently | Approves the final proposal |
+| **Investigate a regression** | Find the cause, fix only what is the test's fault, check the fix | Prioritises bugs, approves fixes |
+| **Review code** | Compare the change with the case, look for reuse, leave drafts | Edits and sends the comments |
 
-## 🛠️ Tech stack
+I also test AI products: the MCP servers that connect assistants to real data. [See how each flow works](https://javierfb83.github.io/#ai).
 
-| Area | Tools |
-|---|---|
-| Test automation | Cypress, Cucumber / Gherkin, Postman, Locust |
-| Languages | TypeScript, JavaScript, Python |
-| CI/CD | GitLab CI, GitHub Actions |
-| Other | Git, Linux |
+## 🧪 Problems I have solved
+
+- **Paying only for the tests that fail:** the full regression runs on our own CI, and only the failures are rerun and recorded in Cypress Cloud.
+- **Unattended performance runs:** an orchestrator that chains the tests, compares each case with its last good run and sends an alert.
+- **From manual case to test, with AI:** a prototype that uses embeddings to find similar tests and allows the model only the steps that already exist.
+- **Product status at a glance:** a page that gathers E2E and API results by area, with history.
+- **What each screen requests:** an automated walkthrough that measures the calls of every section.
+- **Suites that scale:** Cypress and Cucumber with page objects, reusable steps and data prepared through the API.
 
 ## 📚 Featured projects
 
 | Project | Description |
 |---|---|
-| [cypress_bootcamp_2026](https://github.com/JavierFB83/cypress_bootcamp_2026) | Material for my 2026 Cypress automation bootcamp (in Spanish) |
-| [cypress_15](https://github.com/JavierFB83/cypress_15) | Automation bootcam
+| [cypress_bootcamp_2026](https://github.com/JavierFB83/cypress_bootcamp_2026) | Material for my 2026 Cypress bootcamp (in Spanish): page objects, Cucumber, API, accessibility, CI, and AI agents and skills |
+| [cypress_15](https://github.com/JavierFB83/cypress_15) | Automation bootcamp with Cypress 15 |
 | [QA-cheat-sheet](https://github.com/JavierFB83/QA-cheat-sheet) | Quick reference for QA and test automation |
 
-## 🎤 Community
+## 🛠️ Tech stack
 
-- Online courses on test automation with Cypress, taught in Spanish
+| Area | Tools |
+|---|---|
+| Test automation | Cypress, Cucumber / Gherkin, pytest, Postman |
+| Performance | Locust, JMeter |
+| AI | Claude Code, GitHub Copilot, OpenAI API, MCP |
+| Languages | TypeScript, JavaScript, Python |
+| CI/CD | GitLab CI, GitHub Actions, Docker |
+| Other | Git, Linux, MySQL, MongoDB |
+
+## 🎤 Community and background
+
+- Live online Cypress and Cucumber bootcamp, with editions in 2024, 2025 and 2026
 - Talks about Cypress and E2E testing
 - Bug hunts and early access feedback for the Cypress team
+- ISTQB Certified Tester, Foundation Level
 
 ## 📫 Let's connect
 
-Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/javier-flores-qa/), automation or Cypress.
+Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/javier-flores-qa/) about QA, automation or Cypress.
