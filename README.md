@@ -37,8 +37,8 @@ I also test AI products: the MCP servers that connect assistants to real data. [
 
 | Project | Description |
 |---|---|
+| [ai-test-guardrails](https://github.com/JavierFB83/ai-test-guardrails) | Three checks that let me trust tests written by AI agents, with a demo you can run |
 | [cypress_bootcamp_2026](https://github.com/JavierFB83/cypress_bootcamp_2026) | Material for my 2026 Cypress bootcamp (in Spanish): page objects, Cucumber, API, accessibility, CI, and AI agents and skills |
-| [cypress_15](https://github.com/JavierFB83/cypress_15) | Automation bootcamp with Cypress 15 |
 | [QA-cheat-sheet](https://github.com/JavierFB83/QA-cheat-sheet) | Quick reference for QA and test automation |
 
 ## 🛠️ Tech stack
@@ -54,7 +54,7 @@ I also test AI products: the MCP servers that connect assistants to real data. [
 
 ## 🎤 Community and background
 
-- Live online Cypress and Cucumber bootcamp, with editions in 2024, 2025 and 2026
+- Live online Cypress and Cucumber bootcamp, with editions in 2024, 2025 and 2026 and an average of 10 students per course
 - Talks about Cypress and E2E testing
 - Bug hunts and early access feedback for the Cypress team
 - ISTQB Certified Tester, Foundation Level
