@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Javier Flores, QA Lead and Cypress Ambassador">
+<rect width="1200" height="300" fill="#00463c"/>
+<g fill="none" stroke-width="10"><path d="M640 60H1090Q1120 60 1120 90V300" stroke="#e6f5c8"/><path d="M700 115H1072Q1102 115 1102 145V300" stroke="#ff6f59"/><path d="M760 170H1054Q1084 170 1084 200V300" stroke="#6fd3bd"/><path d="M820 225H1036Q1066 225 1066 255V300" stroke="#fff"/></g>
+<g fill="#00463c" stroke="#fff" stroke-width="4"><circle cx="640" cy="60" r="10"/><circle cx="800" cy="60" r="10"/><circle cx="960" cy="60" r="10"/><circle cx="700" cy="115" r="10"/><circle cx="880" cy="115" r="10"/><circle cx="760" cy="170" r="10"/><circle cx="920" cy="170" r="10"/><circle cx="820" cy="225" r="10"/><circle cx="960" cy="225" r="10"/></g>
+<g font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" fill="#fff"><text x="60" y="140" font-size="64" font-weight="700">Javier Flores</text><text x="60" y="190" font-size="27" fill="#e6f5c8">QA Lead and Cypress Ambassador</text>
+<g font-size="17" font-weight="600"><text x="660" y="42">E2E</text><text x="720" y="97">API</text><text x="780" y="152">Performance</text><text x="840" y="207">AI</text></g></g></svg>
